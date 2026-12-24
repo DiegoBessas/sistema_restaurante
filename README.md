@@ -1,6 +1,6 @@
-# sistema_arquitetura
-Trabalho desenvolvido para a disciplina de Arquitetura de Software durante o 2º período de Engenharia de Software. O objetivo é compreender a importância do registro de decisões arquiteturais em projetos de software, utilizando a ferramenta adr-tools e o versionamento no GitHub.
 # Sistema Restaurante
+
+Trabalho desenvolvido para a disciplina de Arquitetura de Software durante o 2º período de Engenharia de Software. O objetivo é compreender a importância do registro de decisões arquiteturais em projetos de software, utilizando a ferramenta adr-tools e o versionamento no GitHub.
 
 Este projeto fictício simula um sistema para gerenciamento de pedidos e produtos em um restaurante. O foco principal é documentar decisões arquiteturais utilizando ADRs (Architecture Decision Records).
 
@@ -23,17 +23,21 @@ Através da ferramenta `adr-tools`, instalada no Linux, para criar e gerenciar o
 3. **Integração contínua com GitHub Actions**  
    Como o projeto está hospedado no GitHub, escolhemos o GitHub Actions por ser gratuito, fácil de configurar e integrado à plataforma, permitindo automação de testes e deploy.
 
+As decisões estão ligadas entre si: por exemplo, o PostgreSQL é acessado pela camada de acesso a dados definida na arquitetura em camadas, e o pipeline de integração contínua roda os testes das camadas e precisa de um PostgreSQL disponível. Esses vínculos estão registrados nos próprios ADRs (seções *Status* e *Decisões relacionadas*).
+
 ## 📁 Estrutura do projeto
 
-sistema-restaurante/ ├── doc/
+```text
+sistema-restaurante/
+├── doc/
 │   └── adr/
 │       ├── 0001-record-architecture-decisions.md
 │       ├── 0002-escolha-de-arquitetura-em-camadas.md
 │       ├── 0003-escolha-de-banco-de-dados-postgresql.md
 │       └── 0004-integracao-continua-com-github-actions.md
-├── src/
+├── Trabalho03.pdf
 └── README.md
-
+```
 
 ## ✅ Objetivo
 
